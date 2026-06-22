@@ -1,7 +1,9 @@
 import React, { useState, useEffect, useCallback } from "react";
 import "./index.css";
 
-const API = "http://localhost:8000/api";
+const API = process.env.REACT_APP_API_URL
+  ? `${process.env.REACT_APP_API_URL}/api`
+  : "http://localhost:8000/api";
 const MAX_GUESSES = 6;
 const GRAY = 0, YELLOW = 1, GREEN = 2;
 
