@@ -21,21 +21,9 @@ from solver import (
 
 app = FastAPI(title="Wordle Solver API", version="2.0.0")
 
-import os
-
-ALLOWED_ORIGINS = [
-    "http://localhost:3000",
-    "https://wordle-solver-uehp.onrender.com",
-]
-# Allow all in dev, specific origins in prod
-if os.getenv("RENDER"):
-    origins = ALLOWED_ORIGINS
-else:
-    origins = ["*"]
-
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=origins,
+    allow_origins=["*"],
     allow_methods=["*"],
     allow_headers=["*"],
 )
