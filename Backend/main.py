@@ -25,7 +25,7 @@ import os
 
 ALLOWED_ORIGINS = [
     "http://localhost:3000",
-    "https://wordle-solver-frontend.onrender.com",  # update with your actual Render URL
+    "https://wordle-solver-uehp.onrender.com",
 ]
 # Allow all in dev, specific origins in prod
 if os.getenv("RENDER"):
